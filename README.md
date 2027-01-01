@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **ParzivalZ73/ParzivalZ73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,8 +12,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi, I'm Jinsei (Jaswant Singh) 👋
-
+# Hello freind 👋
+I'm Jinsei (Jaswant Singh)
 3rd-year B.Tech CSE (AI/ML) student in Jodhpur, India.
 I build AI agents and ML systems.
 
