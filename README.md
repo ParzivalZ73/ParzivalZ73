@@ -12,7 +12,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hello freind 👋
+# Hello friend 👋
 I'm Jinsei (Jaswant Singh)
 3rd-year B.Tech CSE (AI/ML) student in Jodhpur, India.
 I build AI agents and ML systems.
